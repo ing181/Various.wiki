@@ -1,5 +1,5 @@
 ### Med packethanteringssystem<br>
-Ubuntu (samt Lubuntu med flera som basseras på Ubuntu)<br>
+Ubuntu (samt Lubuntu med flera som baseras på Ubuntu)<br>
 `sudo apt-get install program`<br>
 Avinstallera<br>
 `sudo apt-get remove program`<br>
