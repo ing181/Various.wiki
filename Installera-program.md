@@ -1,7 +1,7 @@
 ### Med packethanteringssystem<br>
 Ubuntu (samt Lubuntu med flera som baseras på Ubuntu)<br>
 `sudo apt-get install program`<br>
-EX: `sudo apt-get install ddclient`
+EX: `sudo apt-get install ddclient`<br>
 Avinstallera<br>
 `sudo apt-get remove program`<br>
 Tar också bart alla eventuella configurationsfiler<br>
