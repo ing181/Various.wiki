@@ -6,7 +6,8 @@ Avinstallera<br>
 `sudo apt-get remove program`<br>
 Tar också bart alla eventuella configurationsfiler<br>
 `sudo apt-get remove --purge program`<br>
-EX: `sudo apt-get remove ddclient`
+EX: `sudo apt-get remove ddclient`<br>
+Du kan också använda ett grafiskt gränssnitt. "System Tools", "Software" (Lubuntu)<br>
 ### Utan packethanteringssystem<br>
 Gå till mappen med källkoden<br>
 `./configure`<br>
