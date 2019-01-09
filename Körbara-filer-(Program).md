@@ -1,4 +1,4 @@
-Hittar du i mappar som heter bin (sbin är program som superuser eller systemet får köra)<br>
+Hittar du i mappar som heter bin (i sbin finns program som superuser eller systemet får köra)<br>
 `/home/ingemar/bin`<br>
 `/home/ingemar/bin`<br>
 `/usr/local/sbin`<br>
