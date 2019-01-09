@@ -1,5 +1,6 @@
 Hittar du i mappar som heter bin (sbin)
 ``/home/ingemar/bin``<br>
+``/home/ingemar/bin``<br>
 ``/usr/local/sbin``<br>
 ``/usr/local/bin``<br>
 ``/usr/sbin``<br>
