@@ -1,3 +1,4 @@
+Jag vill göra backup på mitt USB-minne och lägga backupen som en fil på datorn. OBS! Filen blir lika stor som USB-minnet. Kolla hur mycket utrymme du har med `df -h`<br>
 `sudo fdisk -l` Listar dina diskar EX:<br>
 `Disk /dev/sda: 119,2 GiB, 128035676160 bytes, 250069680 sectors`
 `Units: sectors of 1 * 512 = 512 bytes`
