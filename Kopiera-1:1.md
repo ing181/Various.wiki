@@ -21,3 +21,10 @@ Jag vill göra backup på mitt USB-minne och lägga backupen som en fil på dato
 
 `Device     Boot Start      End  Sectors  Size Id Type`
 `/dev/sdb1          32 15630335 15630304  7,5G  c W95 FAT32 (LBA)`
+
+`/dev/sdb` måste vara USB-minnet.<br>
+
+kör nu kommandot `dd if=/dev/sdb of=/home/ingemar/Downloads/backup.img`<br>
+
+Du kan istället köra `ddrescue if=/dev/sdb of=/home/ingemar/Downloads/backup.img`<br>
+Ger mer information under körningen.<br>
