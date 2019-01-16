@@ -1,0 +1,1 @@
+<img src="https://github.com/ing181/linuxtips/blob/master/bild/sudo_pcmanfm.png"><br>
