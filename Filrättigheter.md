@@ -12,6 +12,6 @@ Ett smart system används enligt följande. <br>
 EX: 6 sätter rättighterna till read och write
 kommandot för att ändra filrättigheterna<br>
 chmod<br>
-Filrättighterna anges alltid i ordningen `owner`, `grou`p och `others`<br>
+Filrättighterna anges alltid i ordningen `owner`, `group` och `others`<br>
 EX: `chmod 755 index.html` sätter rättighetern read, write och execute för owner och read och execute för alla andra.<br>
 Vilket är lämpligt för en fil på en webbserver.
