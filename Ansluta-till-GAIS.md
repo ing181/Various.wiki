@@ -1,2 +1,2 @@
-WiFi nätverket GAIS<br>
-Lösenord: Password1
+WiFi nätverket `GAIS`<br>
+Lösenord: `Password1`
