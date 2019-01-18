@@ -26,5 +26,5 @@ Jag vill göra backup på mitt USB-minne och lägga backupen som en fil på dato
 
 kör nu kommandot `dd if=/dev/sdb of=/home/ingemar/Downloads/backup.img`<br>
 
-Du kan istället köra `ddrescue if=/dev/sdb of=/home/ingemar/Downloads/backup.img`<br>
+Du kan istället köra programmet `ddrescue`<br>
 Ger mer information under körningen.<br>
