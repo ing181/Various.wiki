@@ -1,11 +1,11 @@
-`ls `
-`cp `
-`mv`
-`touch`
-`rm`
-`pwd`
-`cd`
-`mkdir`
-`rmdir`
-`cat, grep, less, |`
+`ls`<br>
+`cp`<br>
+`mv`<br>
+`touch`<br>
+`rm`<br>
+`pwd`<br>
+`cd`<br>
+`mkdir`<br>
+`rmdir`<br>
+`cat, grep, less, |`<br>
 
