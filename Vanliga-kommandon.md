@@ -1,9 +1,9 @@
+`pwd` Var är jag?<br>
 `ls` Listar filer och mappar<br>
 `cp` Kopierar<br>
 `mv` Flyttar, namnar om<br>
 `touch` Skapar fil<br>
 `rm` Tar bort fil (eller hela mappar med innehåll, var försiktig!)<br>
-`pwd` Var är jag?<br>
 `cd` Flytta till<br>
 `mkdir` Skapa mapp<br>
 `rmdir` Ta bort mapp<br>
