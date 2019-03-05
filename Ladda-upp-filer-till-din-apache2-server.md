@@ -2,7 +2,7 @@
 Skapa en mapp (upload) med dessa filrättigheter...<br><br>
 <img src="https://github.com/ing181/linuxtips/blob/master/uloaddir/create_folder2.png"><br>
 ...och en mapp till (cgi-bin).<br><br>
-Skapa en html-fil med ett formulär för filuppladdning.<br><br>
+### Skapa en html-fil med ett formulär för filuppladdning.<br><br>
 `<!DOCTYPE html>`<br>
 `<html lang="sv">`<br>
 `<head>`<br>
