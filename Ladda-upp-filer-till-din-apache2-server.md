@@ -27,10 +27,10 @@ $target_path = "/var/www/upload/"; // Absolut sökväg i datorn till foldern dit
 $target_path = $target_path . basename( $_FILES['uploadedfile']['name']);<br><br>
 
 // "echo" skriver ut information på klientens webbsida<br>
-echo "Source=" .        $_FILES['uploadedfile']['name'] . "<br />";<br>
-echo "Destination=" .   $destination_path . "<br />";<br>
-echo "Target path=" .   $target_path . "<br />";<br>
-echo "Size=" .          $_FILES['uploadedfile']['size'] . "<br />";<br>
+echo "Source=" .        $_FILES['uploadedfile']['name'] . "&lt;br /&gt;";<br>
+echo "Destination=" .   $destination_path . "&lt;br /&gt;";<br>
+echo "Target path=" .   $target_path . "&lt;br /&gt;";<br>
+echo "Size=" .          $_FILES['uploadedfile']['size'] . "&lt;br /&gt;";<br>
 
 // Felhantering. I fall det inte funkar får klinten ett felmeddelande<br>
 if(move_uploaded_file($_FILES['uploadedfile']['tmp_name'], $target_path)) {<br>
