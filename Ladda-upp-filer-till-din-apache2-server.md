@@ -40,9 +40,6 @@ _...och en mapp till (cgi-bin). Måste finnas i din webbserver_<br><br>
 `} else{`<br>
 `echo "There was an error uploading the file, please try again!";`<br>
 `}`<br>
-`?>`<br>
-
-
-
+`?>`
 <br><br>
 <a href="https://github.com/ing181/linuxtips/tree/master/uploaddir">Filerna</a>
