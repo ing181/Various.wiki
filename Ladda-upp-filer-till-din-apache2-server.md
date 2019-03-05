@@ -1,7 +1,7 @@
 <img src="https://github.com/ing181/linuxtips/blob/master/uploaddir/create_folder.png"><br>
 _Skapa en mapp (upload) med dessa filrättigheter..._<br><br>
 <img src="https://github.com/ing181/linuxtips/blob/master/uploaddir/create_folder2.png"><br>
-_...och en mapp till (cgi-bin)._<br><br>
+_...och en mapp till (cgi-bin). Måste finnas i din webbserver_<br><br>
 ### Skapa en html-fil med ett formulär för filuppladdning.<br>
 `<!DOCTYPE html>`<br>
 `<html lang="sv">`<br>
