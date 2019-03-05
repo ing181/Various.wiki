@@ -1,6 +1,6 @@
-<img src="https://github.com/ing181/linuxtips/blob/master/uloaddir/create_folder.png"><br>
+<img src="https://github.com/ing181/linuxtips/blob/master/uploaddir/create_folder.png"><br>
 _Skapa en mapp (upload) med dessa filrättigheter..._<br><br>
-<img src="https://github.com/ing181/linuxtips/blob/master/uloaddir/create_folder2.png"><br>
+<img src="https://github.com/ing181/linuxtips/blob/master/uploaddir/create_folder2.png"><br>
 _...och en mapp till (cgi-bin)._<br><br>
 ### Skapa en html-fil med ett formulär för filuppladdning.<br>
 `<!DOCTYPE html>`<br>
@@ -39,4 +39,5 @@ echo "The file ".  basename( $_FILES['uploadedfile']['name']).<br>
 } else{<br>
 echo "There was an error uploading the file, please try again!";<br>
 }<br>
-?><br>
+?><br><br>
+<a href="https://github.com/ing181/linuxtips/tree/master/uploaddir">Filerna</a>
