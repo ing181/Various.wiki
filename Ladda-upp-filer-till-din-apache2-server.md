@@ -1,8 +1,8 @@
 <img src="https://github.com/ing181/linuxtips/blob/master/uloaddir/create_folder.png"><br>
-Skapa en mapp (upload) med dessa filrättigheter...<br><br>
+_Skapa en mapp (upload) med dessa filrättigheter..._<br><br>
 <img src="https://github.com/ing181/linuxtips/blob/master/uloaddir/create_folder2.png"><br>
-...och en mapp till (cgi-bin).<br><br>
-### Skapa en html-fil med ett formulär för filuppladdning.<br><br>
+_...och en mapp till (cgi-bin)._<br><br>
+### Skapa en html-fil med ett formulär för filuppladdning.<br>
 `<!DOCTYPE html>`<br>
 `<html lang="sv">`<br>
 `<head>`<br>
@@ -20,3 +20,23 @@ Skapa en mapp (upload) med dessa filrättigheter...<br><br>
 `</form>`<br>
 `</body>`<br>
 `</html>`<br><br>
+### Skapa en php-fil med ett formulär för filuppladdning. Placera filen i flodern cgi-bin<br>
+<?php // Här startar php<br>
+$target_path = "/var/www/upload/"; // Absolut sökväg i datorn till foldern dit det ska laddas upp<br>
+// Sökvägen och filnamnet<br>
+$target_path = $target_path . basename( $_FILES['uploadedfile']['name']);<br><br>
+
+// "echo" skriver ut information på klientens webbsida<br>
+echo "Source=" .        $_FILES['uploadedfile']['name'] . "<br />";<br>
+echo "Destination=" .   $destination_path . "<br />";<br>
+echo "Target path=" .   $target_path . "<br />";<br>
+echo "Size=" .          $_FILES['uploadedfile']['size'] . "<br />";<br>
+
+// Felhantering. I fall det inte funkar får klinten ett felmeddelande<br>
+if(move_uploaded_file($_FILES['uploadedfile']['tmp_name'], $target_path)) {<br>
+echo "The file ".  basename( $_FILES['uploadedfile']['name']).<br>
+" has been uploaded";<br>
+} else{<br>
+echo "There was an error uploading the file, please try again!";<br>
+}<br>
+?><br>
