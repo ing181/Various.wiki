@@ -20,7 +20,7 @@ _...och en mapp till (cgi-bin)._<br><br>
 `</form>`<br>
 `</body>`<br>
 `</html>`<br><br>
-### Skapa en php-fil med ett formulär för filuppladdning. Placera filen i flodern cgi-bin<br>
+### Skapa en php-fil med ett formulär för filuppladdning. Placera filen i mappen cgi-bin<br>
 <?php // Här startar php<br>
 $target_path = "/var/www/upload/"; // Absolut sökväg i datorn till foldern dit det ska laddas upp<br>
 // Sökvägen och filnamnet<br>
