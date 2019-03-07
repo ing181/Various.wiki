@@ -13,6 +13,7 @@
 <li><a href="https://github.com/ing181/linuxtips/wiki/K%C3%B6rbara-filer-(Program)">Körbara filer</a></li>
 <li><a href="https://github.com/ing181/linuxtips/wiki/L%C3%A4nkar">Länkar</a></li>
 <li><a href="https://github.com/ing181/linuxtips/wiki/Starta-filhanteraren-som-superuser">Starta filhanteraren som superuser</a></li>
+<li><a href="https://github.com/ing181/linuxtips/wiki/Vanliga-kommandon">Vanliga kommandon</a></li>
 </ul>
 <h4>Nätverk</h4>
 <ul>
