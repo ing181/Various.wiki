@@ -1,1 +1,0 @@
-_Ingemar Ceicer_
