@@ -42,4 +42,7 @@ _...och en mapp till (cgi-bin). Måste finnas i din webbserver_<br><br>
 `}`<br>
 `?>`
 <br><br>
-<a href="https://github.com/ing181/linuxtips/tree/master/uploaddir">Filerna</a>
+<a href="https://github.com/ing181/linuxtips/tree/master/uploaddir">Filerna</a><br>
+<a href="https://www.w3schools.com/php/php_file_upload.asp">w3schools</a><br>
+<a href="http://php.net/manual/en/reserved.variables.files.php">$_FILES (PHP-manualen)</a>
+
