@@ -3,6 +3,17 @@
 <ul>
 <li><a href="https://github.com/ing181/linuxtips/wiki/Ladda-upp-filer-till-din-apache2-server">Ladda upp filer till din apache2 server</a></li>
 </ul>
+<h4>Linux</h4>
+<ul>
+<li><a href="https://github.com/ing181/linuxtips/wiki/Filkommandon">Filkommandon</a></li>
+<li><a href="https://github.com/ing181/linuxtips/wiki/Filr%C3%A4ttigheter">Filrättigheter</a></li>
+<li><a href="https://github.com/ing181/linuxtips/wiki/Hj%C3%A4lp-om-kommandon">Hjälp om kommandon</a></li>
+<li><a href="https://github.com/ing181/linuxtips/wiki/Installera-program">Installera program</a></li>
+<li><a href="https://github.com/ing181/linuxtips/wiki/Kopiera-1:1">Kopiera 1:1</a></li>
+<li><a href="https://github.com/ing181/linuxtips/wiki/K%C3%B6rbara-filer-(Program)">Körbara filer</a></li>
+<li><a href="https://github.com/ing181/linuxtips/wiki/L%C3%A4nkar">Länkar</a></li>
+<li><a href="https://github.com/ing181/linuxtips/wiki/Starta-filhanteraren-som-superuser">Starta filhanteraren som superuser</a></li>
+</ul>
 <h4>Nätverk</h4>
 <ul>
 <li><a href="https://github.com/ing181/linuxtips/wiki/Ansluta-till-GAIS">Ansluta till GAIS</a></li>
