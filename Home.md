@@ -1,3 +1,3 @@
-# Welcome to the<br>linuxtips wiki!
+# Welcome to the Various wiki!
 
 ***
