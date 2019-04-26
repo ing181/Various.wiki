@@ -25,4 +25,11 @@
 <ul>
 <li><a href="https://www.lucidar.me/en/dev-c-cpp/how-to-install-qt-creator-on-ubuntu-18-04/" target="_blank">Installera Qt på Ubuntu (Lubuntu)</a></li>
 </ul>
-
+<h4>Qt</h4>
+<ul>
+<li><a href="https://www.lucidar.me/en/dev-c-cpp/how-to-install-qt-creator-on-ubuntu-18-04/" target="_blank">Installera Qt på Ubuntu (Lubuntu)</a></li>
+</ul>
+<h4>Programmering</h4>
+<ul>
+<li><a href="https://www.lucidar.me/en/dev-c-cpp/how-to-install-qt-creator-on-ubuntu-18-04/" target="_blank">Installera Qt på Ubuntu (Lubuntu)</a></li>
+</ul>
