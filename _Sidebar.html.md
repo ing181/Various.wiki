@@ -33,3 +33,6 @@
 <ul>
 <li><a href="https://www.lucidar.me/en/dev-c-cpp/how-to-install-qt-creator-on-ubuntu-18-04/" target="_blank">Installera Qt på Ubuntu (Lubuntu)</a></li>
 </ul>
+<ul>
+<li><a href="https://github.com/ing181/Various/wiki/Atom-Keyboard-Shortcuts" target="_blank">Förenkla kommenteringen med Atom</a></li>
+</ul>
