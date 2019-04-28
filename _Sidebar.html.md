@@ -29,11 +29,11 @@
 <ul>
 <li><a href="https://github.com/ing181/Various/wiki/Astyle-on-Geany">Formatera koden automatiskt (Geany) </a></li>
 </ul>
-<h4>Webbutveckling</h4>
+<h4>git</h4>
 <ul>
 <li><a href="https://github.com/ing181/Various/wiki/git-kommandon" target="_blank">git kommandon</a></li>
 </ul>
-<h4>git</h4>
+<h4>Webbutveckling</h4>
 <ul>
 <li><a href="https://github.com/ing181/Various/wiki/Atom-Keyboard-Shortcuts" target="_blank">Förenkla kommenteringen med Atom</a></li>
 </ul>
