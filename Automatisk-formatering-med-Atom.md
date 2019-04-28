@@ -1,0 +1,1 @@
+Installera tillägget [atom-beautify](https://atom.io/packages/atom-beautify)
