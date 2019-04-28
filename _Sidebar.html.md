@@ -32,6 +32,7 @@
 <h4>git</h4>
 <ul>
 <li><a href="https://github.com/ing181/Various/wiki/git-kommandon" target="_blank">git kommandon</a></li>
+<li><a href="https://github.com/ing181/Various/wiki/.gitignore" target="_blank">.gitignore</a></li>
 </ul>
 <h4>Webbutveckling</h4>
 <ul>
