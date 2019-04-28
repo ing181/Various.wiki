@@ -37,6 +37,6 @@
 <h4>Webbutveckling</h4>
 <ul>
 <li><a href="https://github.com/ing181/Various/wiki/Atom-Keyboard-Shortcuts" target="_blank">Förenkla kommenteringen med Atom</a></li>
-<li><a href="https://github.com/ing181/Various/wiki/Atom-Keyboard-Shortcuts" target="_blank">Förenkla kommenteringen med Atom</a></li>
+<li><a href="https://github.com/ing181/Various/wiki/Automatisk-formatering-med-Atom">Automatisk formatering av koden i Atom</a></li>
 </ul>
 
