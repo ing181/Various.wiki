@@ -3,7 +3,7 @@
 <ul>
 <li><a href="https://github.com/ing181/linuxtips/wiki/Hitta-din-IP-adress,-anslut-till-din-webbserver">Hitta din IP adress, anslut till din webbserver</a></li>
 <li><a href="https://github.com/ing181/linuxtips/wiki/Ladda-upp-filer-till-din-apache2-server">Ladda upp filer till din apache2 server</a></li>
-<li><a href="https://github.com/ing181/Various/wiki/Exportera-och-importera-databas">Importera databaser \> 2 MB</a></li>
+<li><a href="https://github.com/ing181/Various/wiki/Exportera-och-importera-databas">Importera databaser större än 2 MB</a></li>
 </ul>
 <h4>Linux</h4>
 <ul>
