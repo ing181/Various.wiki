@@ -4,6 +4,6 @@
 Öppna pcmanfm (filhanterare) som root, så att du kan editera filen<br>
 `sudo pcmanfm`<br>
 Starta om apache2 webbserver<br>
-`sudo systemctl stop apache2.service`
+`sudo systemctl stop apache2.service`<br>
 `sudo systemctl start apache2.service`
 Nu kan du importera *.sql-filer upp till 4 MB (Lättast med phpMyAdmin)
