@@ -5,5 +5,5 @@
 `sudo pcmanfm`<br>
 Starta om apache2 webbserver<br>
 `sudo systemctl stop apache2.service`<br>
-`sudo systemctl start apache2.service`
+`sudo systemctl start apache2.service`<br>
 Nu kan du importera *.sql-filer upp till 4 MB (Lättast med phpMyAdmin)
